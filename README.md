@@ -10,6 +10,7 @@ Curated List of Resources for Nepali Natural Language Processing
 
 - [High quality TTS data for Nepali](http://www.openslr.org/43) - Multi-speaker TTS data for Nepali (ne-NP) ~2,000 sentences (48kHz, 16 bit, mono, Wave audio)
 - [Large Nepali ASR training data set](http://www.openslr.org/54/) - Nepali ASR training data set containing ~157K utterances (16kHz, 16 bit, mono, FLAC audio).
+- [Kriti — Open Nepali ASR Model](https://naamchelabs.com/models/kriti-v1) - Open 119M-parameter Nepali speech recognition (ASR) model by Naamche Labs. Shares rank #1 of 19 evaluated systems (24.08% WER). Open weights (MIT). [Hugging Face](https://huggingface.co/harrrshall/kriti), [code](https://github.com/Naamche-Labs/kriti).
 - [Devanagiri Numbers(०-९) Spoken Audio](https://drive.google.com/drive/folders/15g57Qa1TQa4Ix6-MiC6v1wieouqp0XAl)
 
 ## 02. News Source
